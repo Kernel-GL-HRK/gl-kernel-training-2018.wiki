@@ -2,7 +2,6 @@
 |-----------------------|---------------------------------------|-------------------|
 | master                | - _for sharing tasks and examples_    |                   |
 |**personal branches:** | - _for students' work_                |                   |
-| Maksym.Telychko       | maksym.telychko@globallogic.com       |                   |
 | Konstantin.Korzhukov  | kostiantyn.korzhukov@globallogic.com  | KonstantineFelix  |
 | Oleksii.Khmara        | oleksii.khmara@globallogic.com        | oleksii-kh        |
 | Illia.Iorin           | illia.iorin@globallogic.com           | illiaSkif         |
@@ -18,6 +17,5 @@
 | Oleksandr.Siruk       | alexsirook@gmail.com                  | Xanchan           |
 | Alexander.Androsov    | eelleekk@gmail.com                    | megaparanoik      |
 | Vadym.Mishchuk        | superoriginalmailboxname@gmail.com    | vad32m            |
-| Viacheslav.Lokoida    | viacheslav.lokoida@gmail.com          |                   |
 | Kostiantyn.Hryschuk   | statheres@gmail.com                   | statheres         |
 | Dmitriy.Ganshin       | d.hanshyn@gmail.com                   | d-ganshin         |
