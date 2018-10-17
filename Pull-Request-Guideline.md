@@ -21,6 +21,7 @@
 * Source code should be formatted according to kernel coding standards.
 * Try to use meaningful names for modules, their API, source files and in code. 
 * Kernel modules should include `MODULE_AUTHOR` and `MODULE_DESCRIPTION`.
+* Use checkpatch ([instruction](https://wintergreenworks.wordpress.com/2012/05/30/checkpatch-linux-coding-style-check/)).
 
 ### Formatting patches
 * Commit messages should include:
