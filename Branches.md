@@ -19,3 +19,7 @@
 | Vadym.Mishchuk        | superoriginalmailboxname@gmail.com    | vad32m            |
 | Kostiantyn.Hryschuk   | statheres@gmail.com                   | statheres         |
 | Dmitriy.Ganshin       | d.hanshyn@gmail.com                   | d-ganshin         |
+| Roman.Nikishyn        | antariel2911@gmail.com                | NikishinRoman     |
+| Oleksandr.Aleksieiev  | oleksandr.aleksieiev@globallogic.com  | ziod              |
+| Dmytro.Shestakov      | dmytro.shestakov@globallogic.com      | hrandib           |
+| Kyrylo.Zharenkov      | kyrylo.zharenkov@globallogic.com      | Kirill71          |
