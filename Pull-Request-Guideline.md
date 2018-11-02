@@ -8,6 +8,8 @@
 
 ### Pull Requests creation
 * Create PRs from development branches in your forks to your personal branch in this repository.
+  * Separate branch (and PR) should be created for each task.
+  * These branches should be forked from your personal branch after merging corresponding task from the `master`.
 * Try to give descriptive title to PR.
 * Treat first message of PR discussion as PR description (you can edit it afterwards) and provide explanation of the work.
 * Apply appropriate [label](https://github.com/Kernel-GL-HRK/gl-kernel-training-2018/labels) to your PRs to reflect its readiness for review.
@@ -16,11 +18,13 @@
 * PR updating:
   * In general a pull request is updated through overwriting the existing branch with changed or newly added commits.
   * Don't forget to describe changes by message in PR conversation.
+* PR merging:
+  * "Create a merge commit" should be used to clearly show scope of each task and dependencies in history.
 
 ### Code formatting
 * Keep sources in dedicated subdirectories under appropriate lesson or practice topic.
 * Source code should be formatted according to kernel coding standards.
-* Try to use meaningful names for modules, their API, source files and in code. 
+* Try to use meaningful names for modules, their API, source files and in code.
 * Kernel modules should include `MODULE_AUTHOR` and `MODULE_DESCRIPTION`.
 * Use checkpatch ([instruction](https://wintergreenworks.wordpress.com/2012/05/30/checkpatch-linux-coding-style-check/)).
 
